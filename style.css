@@ -1,0 +1,69 @@
+/* ESTILOS GENERALES (todo el body) */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #0a0909;
+    max-width: 900px;/*ancho*/
+    margin: 40px auto; /*espacio exterior (lo gris)*/
+    padding: 20px;/*espacio interno (targeta blanca)*/
+    line-height: 1.6;/* separasión entre lineas*/
+}
+
+/* CONTENEDOR PRINCIPAL */
+header, section, footer{
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/*  TITULOS  */
+h1{
+    color: #1e3a8a;
+    margin-bottom: 5px;/*espacio entre el titulo y lo siguiente*/
+}
+
+h2{
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+h3{
+    color: #444;
+}
+
+/* ===== LINKS ===== */
+a{
+    color: #2563eb;
+    text-decoration: none;/*quita decorasion de texto*/
+    font-weight: bold;/*grosor de letra*/
+}
+
+a:hover{/*hace que se interactue cuando el puntero pasa por encima*/
+    text-decoration: underline;/*se subrralla */
+}
+
+/*  LISTAS  */
+ul{
+    padding-left: 20px;/*que tan a la izqierda empieza*/
+}
+
+li{
+    margin-bottom: 6px;/*separasión entre los objetos listados*/
+}
+
+/*  LINEA  */
+hr{/*salto de linea*/
+    border: none;
+    height: 1px;
+    background-color: #d1d5db;
+    margin: 20px 0;
+}
+
+/* FOOTER  */
+footer{/*© 2026 Nicolas Luna*/
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}
